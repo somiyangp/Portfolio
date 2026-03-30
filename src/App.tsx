@@ -1,5 +1,6 @@
 import React from "react";
 import { motion } from "motion/react";
+import { Typewriter } from './components/Typewriter';
 import { 
   Github, 
   Linkedin, 
@@ -53,8 +54,12 @@ export default function App() {
                 {CV_DATA.name}
               </h1>
               <div className="flex flex-wrap gap-4 items-center mb-8">
-                <span className="px-3 py-1 bg-ink text-bg text-sm font-mono uppercase tracking-widest">
-                  {CV_DATA.title}
+                <span className="px-3 py-1 bg-ink text-bg text-sm font-mono tracking-widest">
+                  <Typewriter 
+                    text={CV_DATA.title}
+                    speed={150}
+                    className="text-2xl md:text-3xl text-white font-bold tracking-tight"
+                  />
                 </span>
                 <div className="flex items-center gap-2 text-sm opacity-60">
                   <MapPin size={14} />

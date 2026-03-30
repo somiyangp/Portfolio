@@ -2,8 +2,8 @@ import { CVData } from "./types";
 
 export const CV_DATA: CVData = {
   name: "Somiya Verma",
-  title: "Senior Software Engineer",
-  location: "Leonberg, Germany",
+  title: "Software Engineer",
+  location: "Stuttgart, Germany",
   email: "verma.somiya.de@gmail.com",
   links: {
     linkedin: "https://linkedin.com/in/somiya-verma-13a4a192",
