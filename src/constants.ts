@@ -6,8 +6,8 @@ export const CV_DATA: CVData = {
   location: "Stuttgart, Germany",
   email: "verma.somiya.de@gmail.com",
   links: {
-    linkedin: "https://linkedin.com/in/somiya-verma-13a4a192",
-    github: "https://github.com/somiyangp",
+    linkedin: "https://www.linkedin.com/in/somiya-verma",
+    github: "https://www.github.com/somiyav1",
   },
   summary: "I specialize in building mission-critical systems where reliability is the only option. Over the last five years at Bank of America, I’ve owned the full lifecycle of six Tier-0 microservices that 200,000+ employees depend on daily. For me, high-stakes engineering means taking complete ownership—from architecting for 99.9% availability to the rare 2 AM incident response. I’m passionate about creating resilient, secure, and high-performance platforms that turn complex infrastructure into a seamless experience for the end user.",
   experience: [

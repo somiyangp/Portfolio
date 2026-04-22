@@ -38,6 +38,8 @@ const SkillBadge = ({ skill }: { skill: string; key?: React.Key }) => (
   </span>
 );
 
+const PROFILE_PHOTO_URL = "img/profile.png";
+
 export default function App() {
   return (
     <div className="min-h-screen">
@@ -54,7 +56,7 @@ export default function App() {
                 {CV_DATA.name}
               </h1>
               <div className="flex flex-wrap gap-4 items-center mb-8">
-                <span className="px-3 py-1 bg-ink text-bg text-sm font-mono tracking-widest">
+                <span className="inline-block px-4 py-2 bg-ink text-bg text-lg md:text-2xl font-mono tracking-tight rounded-sm">
                   <Typewriter 
                     text={CV_DATA.title}
                     speed={150}
@@ -73,6 +75,27 @@ export default function App() {
           </div>
           
           <div className="md:col-span-4 p-8 md:p-16 flex flex-col justify-between bg-white/30">
+            <motion.div 
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ delay: 0.2, duration: 0.8 }}
+              className="space-y-12"
+            >
+              <div className="relative inline-block">
+                <div className="w-56 h-56 md:w-72 md:h-72 rounded-full overflow-hidden border border-ink/10 shadow-2xl relative z-10 bg-accent/5 p-4">
+                  <img 
+                    src={PROFILE_PHOTO_URL} 
+                    alt={CV_DATA.name}
+                    className="w-full h-full object-contain scale-150"
+                    referrerPolicy="no-referrer"
+                    onError={(e) => {
+                      const img = e.target as HTMLImageElement;
+                      img.src = `backgroundColor=b6e3f4`;
+                    }}
+                  />
+                </div>
+                <div className="absolute -bottom-5 -right-5 w-40 h-40 bg-accent/20 rounded-full blur-3xl -z-0 animate-pulse" />
+              </div>
             <div className="space-y-6">
               <div className="space-y-1">
                 <p className="label-caps">Contact</p>
@@ -93,6 +116,7 @@ export default function App() {
                 </div>
               </div>
             </div>
+            </motion.div>
             
             <div className="pt-8 border-t border-line mt-8 md:mt-0">
               <p className="text-xs opacity-50 font-mono">
